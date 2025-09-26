@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Huella Animal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1 class="titulo-principal">Huella Animal</h1>
+    <h2 class="subtitulo">Un espacio para admirar recuerdos que unen especies</h2>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="perros.html">Perros</a>
+      <a href="palomas.html">Palomas</a>
+      <a href="quienes.html">Quiénes Somos</a>
+      <a href="favoritos.html">❤️ Favoritos</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="slider">
+      <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
+      <button class="next" onclick="changeSlide(1)">&#10095;</button>
+
+      <div class="slides">
+        <img src="slider1.jpg" class="slide active" alt="Imagen 1">
+        <img src="slider2.jpg" class="slide" alt="Imagen 2">
+        <img src="slider3.jpg" class="slide" alt="Imagen 3">
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Huella Animal - Pagina - Diseño de Interfaces</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

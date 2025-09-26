@@ -1,0 +1,133 @@
+/* Reset básico */
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color:#fff3e0; /* Fondo cálido */
+  color:#333;
+  text-align:center;
+}
+
+header {
+  background-color:#ff8c42; /* Naranja cálido */
+  color:white;
+  padding:25px 10px;
+  box-shadow:0 4px 6px rgba(0,0,0,0.1);
+}
+
+nav { margin-top:15px; }
+nav a {
+  margin:0 15px;
+  text-decoration:none;
+  color:white;
+  font-weight:bold;
+  transition:0.3s;
+}
+nav a:hover { color:#ffd180; }
+
+.titulo-principal { font-size:60px; margin-bottom:10px; }
+.subtitulo { font-size:24px; font-weight:300; color:#ffe0b2; }
+
+main { padding:30px 15px; display:flex; flex-direction:column; align-items:center; }
+
+/* Slider */
+.slider {
+  position: relative;
+  max-width: 800px;
+  margin: 40px auto;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.slides img {
+  width: 100%;
+  display: none;
+  border-radius: 15px;
+}
+
+.slides img.active { display: block; }
+
+/* Botones del slider */
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(255, 140, 66, 0.6);
+  color: white;
+  border: none;
+  font-size: 30px;
+  padding: 12px 18px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.prev:hover, .next:hover { background-color: rgba(255, 140, 66, 0.9); }
+.prev { left: 15px; }
+.next { right: 15px; }
+
+/* Galerías de fotos (perros/palomas/favoritos) estilo "Pinterest" */
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* Tamaño mediano y uniforme para las imágenes de las secciones */
+.foto-card {
+  position: relative;
+  width: 220px;          /* ancho reducido */
+  height: 220px;         /* alto fijo para mantener proporción cuadrada */
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  background-color: white;
+  transition: transform 0.3s;
+}
+
+.foto-card:hover { transform: translateY(-5px); }
+
+.foto-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;    /* recorta la imagen para cubrir el contenedor sin deformarla */
+  display: block;
+}
+
+.foto-card button {
+  position:absolute;
+  bottom:10px;
+  right:10px;
+  background-color: rgba(255,77,77,0.9);
+  border:none;
+  color:white;
+  font-size:18px;
+  padding:8px 12px;
+  border-radius:50%;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.foto-card button:hover { background-color: rgba(230,0,0,0.9); }
+
+/* Avatares y equipo */
+.avatar { width:150px; border-radius:50%; margin:20px; }
+.equipo { width:300px; border-radius:15px; margin-top:20px; }
+
+footer {
+  background-color:#d35400; /* naranja oscuro */
+  color:white;
+  text-align:center;
+  padding:15px;
+  margin-top:40px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .galeria { flex-direction:column; align-items:center; }
+  .titulo-principal { font-size:45px; }
+  .subtitulo { font-size:18px; }
+}
+
